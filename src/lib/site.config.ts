@@ -224,7 +224,7 @@ export const siteConfig: SiteConfig = {
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
   // The archived site's Facebook / Instagram icons linked nowhere ('#');
   // listed in `pending`.
-  social: [],
+  social: [{ label: '', href: '' }],
   // Not published by the charity; awaiting its confirmation (listed in `pending`).
   ein: '',
   // The archived site showed a placeholder number only; listed in `pending`.
@@ -248,7 +248,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['ein', 'phone', 'address', 'guidestar', 'social', 'donationUrl', 'volunteerUrl'],
+  pending: ['ein', 'phone', 'address', 'guidestar', 'donationUrl', 'volunteerUrl'],
 }
 
 function configuredBasePath(): string {
